@@ -12,4 +12,4 @@ As coding and research agents take over routine implementation, I focus on the l
 - **Turning judgment into reusable harnesses** — codifying evaluation standards, cross-model verification, and failure checks into skills and workflows that compound over time.
 - **Deciding where intelligence belongs** — making system-level tradeoffs across data, post-training, serving constraints, and agent loops, and owning delivery from hypothesis to production.
 
-[Blog](https://bluesmmm.github.io/) · [X (@lunatic_skyii)](https://x.com/lunatic_skyii) · [LinkedIn](https://www.linkedin.com/in/lxinyujeff/) · [Email](mailto:lxinyujeff@gmail.com)
+[Blog](https://bluesmmm.github.io/) · [X](https://x.com/lunatic_skyii) · [LinkedIn](https://www.linkedin.com/in/lxinyujeff/) · [Email](mailto:lxinyujeff@gmail.com)
