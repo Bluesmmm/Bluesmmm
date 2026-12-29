@@ -2,7 +2,7 @@
   <img src="assets/header.svg" alt="" width="100%" />
 </p>
 
-# HI
+# Greetings
 
 I'm currently a LLM algorithm engineer working across post-training, inference systems, and autonomous agent harnesses.
 
