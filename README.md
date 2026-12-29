@@ -29,17 +29,20 @@ As coding and research agents take over routine implementation, I focus on the l
 
 ## BLOG
 
-<table>
-  <tr>
-    <td><a href="https://bluesmmm.github.io/writing/when-agents-execute/"><img src="assets/cards/card-when-agents-execute.svg" width="320" height="136" alt="What Still Compounds When Agents Execute" /></a></td>
-    <td><a href="https://bluesmmm.github.io/writing/harness-vs-weights/"><img src="assets/cards/card-harness-vs-weights.svg" width="320" height="136" alt="Harness vs. Weights: Where Should Intelligence Live?" /></a></td>
-    <td><a href="https://bluesmmm.github.io/writing/auditing-evals/"><img src="assets/cards/card-auditing-evals.svg" width="320" height="136" alt="Auditing Evals Before Autonomous Loops Game Them" /></a></td>
-    <td><a href="https://bluesmmm.github.io/writing/"><img src="assets/cards/card-all-writing.svg" width="320" height="136" alt="All Writing on bluesmmm.github.io" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://bluesmmm.github.io/writing/">
+    <img src="assets/writing-strip.svg" alt="Recent writing on bluesmmm.github.io" width="100%" />
+  </a>
+</p>
+
+- `2026-12-29` · [What Still Compounds When Agents Execute](https://bluesmmm.github.io/writing/when-agents-execute/)
+- `2026-12-27` · [Harness vs. Weights: Where Should Intelligence Live?](https://bluesmmm.github.io/writing/harness-vs-weights/)
+- `2026-12-24` · [Auditing Evals Before Autonomous Loops Game Them](https://bluesmmm.github.io/writing/auditing-evals/)
 
 <p align="center">
   <img src="assets/divider-rev.svg" alt="" width="100%" />
 </p>
 
-[Blog](https://bluesmmm.github.io/) · [X](https://x.com/lunatic_skyii) · [LinkedIn](https://www.linkedin.com/in/lxinyujeff/) · [Email](mailto:lxinyujeff@gmail.com)
+<p align="left">
+  <a href="https://x.com/lunatic_skyii" title="X"><img src="assets/icons/x.svg" width="34" height="34" alt="X" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/lxinyujeff/" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="34" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:lxinyujeff@gmail.com" title="Email"><img src="assets/icons/email.svg" width="34" height="34" alt="Email" /></a>
+</p>
