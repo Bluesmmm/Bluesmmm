@@ -4,7 +4,7 @@
 
 # Greetings
 
-I'm currently an LLM algorithm engineer at [@Z.ai]((https://huggingface.co/zai-org)), working across post-training, inference systems, and autonomous agent harnesses.
+I'm currently an LLM algorithm engineer at [@Z.ai](https://huggingface.co/zai-org), working across post-training, inference systems, and autonomous agent harnesses.
 
 As coding and research agents take over routine implementation, I focus on the leverage that still depends on human judgment:
 
