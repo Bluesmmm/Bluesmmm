@@ -4,7 +4,7 @@
 
 # Greetings
 
-I'm currently an LLM algorithm engineer at [@Z.ai]([https://github.com/zai-org](https://huggingface.co/zai-org)), working across post-training, inference systems, and autonomous agent harnesses.
+I'm currently an LLM algorithm engineer at [@Z.ai]((https://huggingface.co/zai-org)), working across post-training, inference systems, and autonomous agent harnesses.
 
 As coding and research agents take over routine implementation, I focus on the leverage that still depends on human judgment:
 
@@ -27,7 +27,7 @@ As coding and research agents take over routine implementation, I focus on the l
 >
 > A solo engineer with a disciplined agent harness outperforms a slow team buried in handoffs.
 
-## Writing
+## BLOG
 
 - `2026-12-29` · [What Still Compounds When Agents Execute](https://bluesmmm.github.io/writing/when-agents-execute/)
 
