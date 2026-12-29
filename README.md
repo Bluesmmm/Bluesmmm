@@ -12,6 +12,10 @@ As coding and research agents take over routine implementation, I focus on the l
 - **Turning judgment into reusable harnesses** — codifying evaluation standards, cross-model verification, and failure checks into skills and workflows that compound over time.
 - **Deciding where intelligence belongs** — making system-level tradeoffs across data, post-training, serving constraints, and agent loops, and owning delivery from hypothesis to production.
 
+<p align="center">
+  <img src="assets/divider-fwd.svg" alt="" width="100%" />
+</p>
+
 ## Questions I'm Exploring
 
 - Where does harness self-improvement plateau, and when must weight-level Agentic RL take over?
@@ -19,18 +23,24 @@ As coding and research agents take over routine implementation, I focus on the l
 - What is the minimal coordination protocol for a parallel agent fleet to run asynchronously without drifting?
 - When does a tighter harness plus test-time compute beat a larger base model under real latency and cost budgets?
 
-## Working Principles
-
-> Don't fine-tune what belongs in the harness — and don't patch in the harness what belongs in the data.
->
-> Every evaluation you stop auditing will eventually be gamed by your own optimization loop.
->
-> A solo engineer with a disciplined agent harness outperforms a slow team buried in handoffs.
+<p align="center">
+  <img src="assets/principles.svg" alt="Working Principles" width="100%" />
+</p>
 
 ## BLOG
 
-- `2026-12-29` · [What Still Compounds When Agents Execute](https://bluesmmm.github.io/writing/when-agents-execute/)
+<p align="center">
+  <a href="https://bluesmmm.github.io/writing/">
+    <img src="assets/writing-strip.svg" alt="Recent writing on bluesmmm.github.io" width="100%" />
+  </a>
+</p>
 
----
+- `2026-12-29` · [What Still Compounds When Agents Execute](https://bluesmmm.github.io/writing/when-agents-execute/)
+- `2026-12-27` · [Harness vs. Weights: Where Should Intelligence Live?](https://bluesmmm.github.io/writing/harness-vs-weights/)
+- `2026-12-24` · [Auditing Evals Before Autonomous Loops Game Them](https://bluesmmm.github.io/writing/auditing-evals/)
+
+<p align="center">
+  <img src="assets/divider-rev.svg" alt="" width="100%" />
+</p>
 
 [Blog](https://bluesmmm.github.io/) · [X](https://x.com/lunatic_skyii) · [LinkedIn](https://www.linkedin.com/in/lxinyujeff/) · [Email](mailto:lxinyujeff@gmail.com)

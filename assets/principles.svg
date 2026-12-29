@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 80" width="880" height="80" role="img" aria-label="Working principles">
+  <rect x="0.5" y="0.5" width="879" height="79" rx="8" fill="#ffffff" stroke="#eaeef2" stroke-width="1"/>
+  <line x1="20" y1="20" x2="20" y2="60" stroke="#1f2328" stroke-width="2" stroke-linecap="round"/>
+  <text x="36" y="26" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="#8c959f">WORKING PRINCIPLES</text>
+
+  <text x="36" y="53" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328" opacity="1">
+    Don't fine-tune what belongs in the harness — and don't patch in the harness what belongs in the data.
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="15s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="36" y="53" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328" opacity="0">
+    Every evaluation you stop auditing will eventually be gamed by your own optimization loop.
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.35;0.62;0.66;1" dur="15s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="36" y="53" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#1f2328" opacity="0">
+    A solo engineer with a disciplined agent harness outperforms a slow team buried in handoffs.
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.64;0.68;0.95;1" dur="15s" repeatCount="indefinite"/>
+  </text>
+
+  <circle cx="826" cy="23" r="2.6" fill="#1f2328">
+    <animate attributeName="fill" values="#1f2328;#1f2328;#d8dee4;#d8dee4;#1f2328" keyTimes="0;0.29;0.33;0.96;1" dur="15s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="838" cy="23" r="2.6" fill="#d8dee4">
+    <animate attributeName="fill" values="#d8dee4;#d8dee4;#1f2328;#1f2328;#d8dee4;#d8dee4" keyTimes="0;0.31;0.35;0.62;0.66;1" dur="15s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="850" cy="23" r="2.6" fill="#d8dee4">
+    <animate attributeName="fill" values="#d8dee4;#d8dee4;#1f2328;#1f2328;#d8dee4" keyTimes="0;0.64;0.68;0.95;1" dur="15s" repeatCount="indefinite"/>
+  </circle>
+</svg>

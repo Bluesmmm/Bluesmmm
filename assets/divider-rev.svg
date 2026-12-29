@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 14" width="880" height="14" role="img" aria-hidden="true">
+  <rect width="880" height="14" fill="#ffffff"/>
+  <line x1="0" y1="7" x2="880" y2="7" stroke="#eaeef2" stroke-width="1"/>
+  <circle cy="7" r="2.1" fill="#1f2328">
+    <animate attributeName="cx" values="880;0" dur="8.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+    <animate attributeName="opacity" values="0;0.78;0.78;0" keyTimes="0;0.1;0.9;1" dur="8.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
