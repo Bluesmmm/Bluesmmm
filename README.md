@@ -2,9 +2,9 @@
   <img src="assets/header.svg" alt="" width="100%" />
 </p>
 
-# Xinyu (Jeff) Liu
+# HI
 
-LLM algorithm engineer working across post-training, inference systems, and autonomous agent harnesses.
+I'm currently a LLM algorithm engineer working across post-training, inference systems, and autonomous agent harnesses.
 
 As coding and research agents take over routine implementation, I focus on the leverage that still depends on human judgment:
 
