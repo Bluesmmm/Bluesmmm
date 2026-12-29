@@ -35,10 +35,6 @@ As coding and research agents take over routine implementation, I focus on the l
   </a>
 </p>
 
-- `2026-12-29` · [What Still Compounds When Agents Execute](https://bluesmmm.github.io/writing/when-agents-execute/)
-- `2026-12-27` · [Harness vs. Weights: Where Should Intelligence Live?](https://bluesmmm.github.io/writing/harness-vs-weights/)
-- `2026-12-24` · [Auditing Evals Before Autonomous Loops Game Them](https://bluesmmm.github.io/writing/auditing-evals/)
-
 <p align="center">
   <img src="assets/divider-rev.svg" alt="" width="100%" />
 </p>
